@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microstudio Film — Wedding, Event, Photobooth & Videografi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Header & Navigasi -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#beranda" class="brand">
+                <span class="brand-mark">MF</span>
+                <span class="brand-text">Microstudio <em>Film</em></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#beranda">Beranda</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#portofolio">Portofolio</a>
+                <a href="#paket">Paket</a>
+                <a href="#booking" class="btn btn-gold btn-sm">Booking Jadwal</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="eyebrow">Studio Foto &amp; Sinematografi</p>
+            <h1>Abadikan Momen Berharga dengan Sentuhan <span>Sinematik</span></h1>
+            <p class="hero-desc">
+                Layanan fotografi wedding &amp; event acara, photobooth cetak instan, hingga produksi video sinematik untuk mengabadikan setiap cerita dengan visual tajam dan emosional.
+            </p>
+            <div class="hero-actions">
+                <a href="#booking" class="btn btn-gold">Reservasi Sekarang</a>
+                <a href="#portofolio" class="btn btn-outline">Lihat Portofolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Utama -->
+    <section class="section" id="layanan">
+        <div class="container">
+            <div class="section-header">
+                <p class="eyebrow">Layanan Kami</p>
+                <h2>Solusi Visual untuk Setiap Acara</h2>
+                <p>Dirancang untuk pernikahan intim, acara perusahaan, perayaan ulang tahun, hingga produksi konten video.
+                </p>
+            </div>
+
+            <div class="grid-4">
+                <article class="card service-card">
+                    <div class="card-tag">01 · Wedding</div>
+                    <h3>Fotografi Wedding</h3>
+                    <p>Dokumentasi akad, resepsi, hingga sesi pre-wedding dengan tone warna natural-sinematik dan hasil edit terkurasi.</p>
+                    <a href="#paket" data-service="Fotografi Wedding" class="card-link pilih-layanan">Pilih Layanan
+                        →</a>
+                </article>
+
+                <article class="card service-card">
+                    <div class="card-tag">02 · Event</div>
+                    <h3>Fotografi Event &amp; Acara</h3>
+                    <p>Liputan cepat dan detail untuk seminar, konser, wisuda, gathering kantor, serta peluncuran produk.
+                    </p>
+                    <a href="#paket" data-service="Fotografi Event" class="card-link pilih-layanan">Pilih Layanan →</a>
+                </article>
+
+                <article class="card service-card">
+                    <div class="card-tag">03 · Photobooth</div>
+                    <h3>Photobooth Instan</h3>
+                    <p>Lighting studio profesional, properti menarik, frame kustom sesuai tema acara, dan cetak foto langsung di lokasi.</p>
+                    <a href="#paket" data-service="Photobooth" class="card-link pilih-layanan">Pilih Layanan →</a>
+                </article>
+
+                <article class="card service-card">
+                    <div class="card-tag">04 · Videografi</div>
+                    <h3>Videografi &amp; Film</h3>
+                    <p>Highlight film, teaser media sosial, dan dokumentasi multi-angle beresolusi tinggi dengan audio bersih.
+                    </p>
+                    <a href="#paket" data-service="Videografi" class="card-link pilih-layanan">Pilih Layanan →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio Galeri -->
+    <section class="section section-alt" id="portofolio">
+        <div class="container">
+            <div class="section-header">
+                <p class="eyebrow">Karya Terbaru</p>
+                <h2>Galeri Portofolio</h2>
+                <p>Klik salah satu karya untuk melihat detail peralatan dan lokasi pemotretan.</p>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter kategori portofolio">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="event">Event</button>
+                <button class="filter-btn" data-filter="photobooth">Photobooth</button>
+                <button class="filter-btn" data-filter="videografi">Videografi</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- Paket Harga -->
+    <section class="section" id="paket">
+        <div class="container">
+            <div class="section-header">
+                <p class="eyebrow">Pilihan Paket</p>
+                <h2>Paket Transparan &amp; Fleksibel</h2>
+                <p>Dapat disesuaikan dengan durasi acara, jumlah kru, serta kebutuhan cetak atau video.</p>
+            </div>
+
+            <div class="grid-3">
+                <article class="card pricing-card">
+                    <p class="package-label">Event &amp; Gathering</p>
+                    <h3>Essential Event</h3>
+                    <p class="price">Rp 2.200.000</p>
+                    <ul class="feature-list">
+                        <li>1 Fotografer utama (durasi hingga 6 jam)</li>
+                        <li>Semua file foto mentah terkurasi via Google Drive</li>
+                        <li>60 foto pilihan dengan color grading sinematik</li>
+                        <li>Penyerahan hasil maksimal 5 hari kerja</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full btn-book" data-package="Essential Event (Rp 2.200.000)">Pilih Paket</button>
+                </article>
+
+                <article class="card pricing-card featured">
+                    <span class="badge">Paling Diminati</span>
+                    <p class="package-label">Wedding &amp; Photobooth</p>
+                    <h3>Signature Wedding + Booth</h3>
+                    <p class="price">Rp 6.500.000</p>
+                    <ul class="feature-list">
+                        <li>2 Fotografer + 1 Videografer (durasi hingga 10 jam)</li>
+                        <li>Film highlight 3–4 menit + video teaser 60 detik</li>
+                        <li>Photobooth 3 jam + cetak 4R unlimited + frame kustom</li>
+                        <li>Album cetak eksklusif + galeri online</li>
+                    </ul>
+                    <button class="btn btn-gold btn-full btn-book" data-package="Signature Wedding + Booth (Rp 6.500.000)">Pilih Paket</button>
+                </article>
+
+                <article class="card pricing-card">
+                    <p class="package-label">Produksi &amp; Kampanye</p>
+                    <h3>Cinematic Film Pro</h3>
+                    <p class="price">Rp 4.500.000</p>
+                    <ul class="feature-list">
+                        <li>Tim video 2 orang + lighting &amp; gimbal stabilizer</li>
+                        <li>Rekaman 4K log profile dengan sound mixing rapi</li>
+                        <li>1 video utama berdurasi 2–3 menit + 2 versi vertikal</li>
+                        <li>1 kali revisi minor setelah preview draft</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full btn-book" data-package="Cinematic Film Pro (Rp 4.500.000)">Pilih Paket</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulir Booking -->
+    <section class="section section-alt" id="booking">
+        <div class="container booking-wrapper">
+            <div class="booking-info">
+                <p class="eyebrow">Reservasi Jadwal</p>
+                <h2>Amankan Tanggal Acara Anda</h2>
+                <p>
+                    Isi detail acara di samping untuk mengecek ketersediaan tanggal dan langsung mengirim format pemesanan ke WhatsApp tim <strong>Microstudio Film</strong>.
+                </p>
+                <div class="contact-meta">
+                    <div><strong>Email:</strong> halo@microstudiofilm.id</div>
+                    <div><strong>WhatsApp:</strong> +62 812-3456-7890</div>
+                    <div><strong>Jam Operasional:</strong> Senin–Minggu, 09.00–21.00 WIB</div>
+                </div>
+            </div>
+
+            <form class="card booking-form" id="bookingForm" novalidate>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Contoh: Raka Pratama" required />
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="wa">Nomor WhatsApp</label>
+                        <input type="tel" id="wa" name="wa" placeholder="0812xxxxxxxx" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Acara</label>
+                        <input type="date" id="tanggal" name="tanggal" required />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="paketSelect">Layanan / Paket Dipilih</label>
+                    <select id="paketSelect" name="paket">
+                        <option value="Fotografi Wedding">Fotografi Wedding</option>
+                        <option value="Fotografi Event">Fotografi Event</option>
+                        <option value="Photobooth">Photobooth</option>
+                        <option value="Videografi">Videografi</option>
+                        <option value="Essential Event (Rp 2.200.000)">Essential Event (Rp 2.200.000)</option>
+                        <option value="Signature Wedding + Booth (Rp 6.500.000)" selected>Signature Wedding + Booth (Rp
+                            6.500.000)</option>
+                        <option value="Cinematic Film Pro (Rp 4.500.000)">Cinematic Film Pro (Rp 4.500.000)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="lokasi">Lokasi &amp; Catatan Tambahan</label>
+                    <textarea id="lokasi" name="lokasi" rows="3" placeholder="Tuliskan lokasi venue, perkiraan jam mulai, atau konsep khusus..."></textarea>
+                </div>
+
+                <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+                <button type="submit" class="btn btn-gold btn-full">Kirim Permintaan via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="brand">
+                <span class="brand-mark">MF</span>
+                <span class="brand-text">Microstudio <em>Film</em></span>
+            </div>
+            <p>© <span id="year"></span> Microstudio Film. Fotografi Wedding, Event, Photobooth &amp; Videografi.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Lightbox Portofolio -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <div class="lightbox-box">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">&times;</button>
+            <img id="lightboxImg" src="" alt="" />
+            <div class="lightbox-caption">
+                <span class="card-tag" id="lightboxCategory"></span>
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxMeta"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
